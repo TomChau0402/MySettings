@@ -63,9 +63,12 @@ struct SettingsView: View {
         .navigationTitle("Settings")
     }
     
-#Preview {
-        SettingsView()
+}
+        
+    
+    #Preview{
+    SettingsView()
     }
     
     
-}
+
